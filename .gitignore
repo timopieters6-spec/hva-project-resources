@@ -1,7 +1,1 @@
-/ignored/*
-!/ignored/Bedrijfsrelatie/
-!/ignored/Onderwijsrelatie/
-/ignored/Bedrijfsrelatie/*
-!/ignored/Bedrijfsrelatie/.gitkeep
-/ignored/Onderwijsrelatie/*
-!/ignored/Onderwijsrelatie/.gitkeep
+/ignored/

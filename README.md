@@ -8,16 +8,15 @@ Deze repository bevat alleen kant-en-klare PDF-documenten. De bijbehorende LaTeX
 
 ### Bedrijfsrelatie
 
-- [Engineering proposal](./engineering_proposal.pdf)
-- [Lab project intake - begeleide checklist](./intake_lab_checklist_guided.pdf)
-- [Lab project intake - compacte checklist](./intake_lab_checklist_compact.pdf)
-- [Client project intake](./client_project_intake.pdf)
+- [Lab project intake - begeleide checklist](./Bedrijfsrelatie/intake_lab_checklist_guided.pdf)
+- [Lab project intake - compacte checklist](./Bedrijfsrelatie/intake_lab_checklist_compact.pdf)
+- [Client project intake](./Bedrijfsrelatie/client_project_intake.pdf)
 
 ### Onderwijsrelatie
 
-- [Onderwijs projectintake](./onderwijs_project_intake.pdf)
-- [Onderwijs urenregistratie](./onderwijs_urenregistratie.pdf)
-- [Onderwijs activiteitenlog](./onderwijs_activiteitenlog.pdf)
+- [Onderwijs projectintake](./Onderwijsrelatie/onderwijs_project_intake.pdf)
+- [Onderwijs urenregistratie](./Onderwijsrelatie/onderwijs_urenregistratie.pdf)
+- [Onderwijs activiteitenlog](./Onderwijsrelatie/onderwijs_activiteitenlog.pdf)
 
 ## Gebruik
 
