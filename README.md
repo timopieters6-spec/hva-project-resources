@@ -1,49 +1,31 @@
-# HVA hulpmiddelen - openbare PDF-documenten
+# HVA hulpmiddelen
 
-Openbare documenten voor bedrijven, onderwijsinstellingen, studenten en projectpartners.
+Openbare formulieren en hulpmiddelen voor bedrijven, onderwijsinstellingen en studenten. Kies hieronder wat je zoekt.
 
-Deze repository bevat openbare documenten en hulpmiddelen. De bijbehorende LaTeX-, Texpile- en bewerkbronnen worden in een afzonderlijke, priverepository onderhouden.
+## Bedrijven
 
-## Documentatie
+- [Een project aanmelden](./01%20OPDRACHTGEVERS/01%20BEDRIJVEN/01%20OPDRACHT%20AANMELDEN/client_project_intake.pdf)
 
-### Bedrijfsrelatie
+## Onderwijs
 
-#### Intake
+- [Een onderwijsproject aanmelden](./01%20OPDRACHTGEVERS/02%20ONDERWIJS/01%20PROJECT%20AANMELDEN/onderwijs_project_intake.pdf)
 
-- [Lab project intake - begeleide checklist](./01%20DOCUMENTATIE/Bedrijfsrelatie/Intake/intake_lab_checklist_guided.pdf)
-- [Lab project intake - compacte checklist](./01%20DOCUMENTATIE/Bedrijfsrelatie/Intake/intake_lab_checklist_compact.pdf)
-- [Client project intake](./01%20DOCUMENTATIE/Bedrijfsrelatie/Intake/client_project_intake.pdf)
+## Labprojecten
 
-### Onderwijsrelatie
+Gebruik een van deze checklists voor de labintake:
 
-#### Intake
+- [Begeleide checklist](./01%20OPDRACHTGEVERS/03%20LABPROJECTEN/01%20INTAKECHECKLISTS/intake_lab_checklist_guided.pdf)
+- [Compacte checklist](./01%20OPDRACHTGEVERS/03%20LABPROJECTEN/01%20INTAKECHECKLISTS/intake_lab_checklist_compact.pdf)
 
-- [Onderwijs projectintake](./01%20DOCUMENTATIE/Onderwijsrelatie/Intake/onderwijs_project_intake.pdf)
+## Studenten
 
-#### Activiteitenlog
+- [Standaard bestellijsten](./02%20STUDENTEN/01%20STANDAARD%20BESTELLIJSTEN/)
+- [Uren- en activiteitenregistratie](./02%20STUDENTEN/02%20UREN%20EN%20ACTIVITEITEN/)
+- [Werkinstructies](./02%20STUDENTEN/03%20WERKINSTRUCTIES/)
+- [Links en inspiratie](./02%20STUDENTEN/04%20LINKS%20%26%20INSPIRATIE/links.md)
 
-- [Onderwijs activiteitenlog](./01%20DOCUMENTATIE/Onderwijsrelatie/Activiteitenlog/onderwijs_activiteitenlog.pdf)
+## Gebruik en bijdragen
 
-#### Urenregistratie
-
-- [Onderwijs urenregistratie](./01%20DOCUMENTATIE/Onderwijsrelatie/Urenregistratie/onderwijs_urenregistratie.pdf)
-
-## Extra documenten
-
-De volgende mappen zijn bedoeld voor openbare projectdocumenten en spreadsheets:
-
-- `01 DOCUMENTATIE/01.01 MEETING` - vergaderdocumenten
-- `01 DOCUMENTATIE/01.02 PVE` - documenten met programma's van eisen
-- `01 DOCUMENTATIE/0103 EXPENSES/010301 MATERIAL LOGGING` - materiaalregistratie
-- `01 DOCUMENTATIE/0103 EXPENSES/010302 HOUR LOGGING` - urenregistratie
-- `01 DOCUMENTATIE/0104 Verslagen` - verslagen en rapporten
+De bijbehorende LaTeX-, Texpile- en bewerkbronnen worden in een afzonderlijke, priverepository onderhouden. Voor verzoeken, verbeteringen of opmerkingen kun je een issue openen.
 
 Alles in deze repository is openbaar op GitHub. Voeg geen vertrouwelijke, persoonlijke of anderszins gevoelige informatie toe.
-
-## Gebruik
-
-Download het benodigde PDF-bestand en vul het formulier in volgens de instructies op het document.
-
-## Bijdragen
-
-Voor verzoeken, verbeteringen of opmerkingen kunt u een issue openen in deze repository.
